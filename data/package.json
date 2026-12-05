@@ -1,0 +1,8 @@
+{
+  "name": "myflix-update-api",
+  "version": "1.0.0",
+  "description": "In-app update endpoint — returns APK download URL from GitHub JSON",
+  "engines": {
+    "node": ">=18"
+  }
+}
